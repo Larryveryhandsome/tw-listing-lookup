@@ -29,6 +29,7 @@
     if (remember) {
       try { localStorage.setItem(KEY, JSON.stringify({ label, text })); } catch (e) { /* 檔案太大或無法存，就只用這一次 */ }
     }
+    tries();
     if ($('dataInfo')) $('dataInfo').textContent = `目前資料：${label}，共 ${records.length} 筆。`;
     setStatus(`已載入 ${records.length} 筆資料，可以開始查詢。`);
     return true;
@@ -134,6 +135,18 @@
     if (SRC.type === 'csvUrl') ready = initCsvUrl(); else initCSV();
   }
   $('form').addEventListener('submit', e => { e.preventDefault(); query($('q').value); });
+
+  // 還在用示範資料時，給幾個可以直接按的例子
+  function tries() {
+    const box = $('tries');
+    if (!box) return;
+    box.hidden = !/示範資料/.test(dataLabel);
+    box.innerHTML = box.hidden ? '' : '<span>按一下試試：</span>' + ['1', '透天', '電梯大樓', '店長'].map(w => `<button type="button" data-q="${esc(w)}">${esc(w)}</button>`).join('');
+  }
+  if ($('tries')) $('tries').addEventListener('click', e => {
+    const b = e.target.closest('[data-q]');
+    if (b) { $('q').value = b.dataset.q; query(b.dataset.q); }
+  });
 
   // 網址帶 ?id=12 會直接查（方便做成書籤或 QR code）
   const pre = new URLSearchParams(location.search).get('id');

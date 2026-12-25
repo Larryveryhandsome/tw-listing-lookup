@@ -1,3 +1,11 @@
+<!-- 門面開始 -->
+<p align="center"><a href="https://larryveryhandsome.github.io/tw-listing-lookup/"><img src="docs/cover.webp" alt="編號查詢：客人問 12 號在哪，三秒找到" width="100%"></a></p>
+
+<p align="center"><a href="https://larryveryhandsome.github.io/tw-listing-lookup/"><img alt="打開來用" src="https://img.shields.io/badge/%E2%96%B6%20%E6%89%93%E9%96%8B%E4%BE%86%E7%94%A8-1f63b5?style=for-the-badge"></a> <a href="https://line.me/ti/p/xzHT2IywOM"><img alt="加 LINE 問" src="https://img.shields.io/badge/%F0%9F%92%AC%20%E5%8A%A0%20LINE%20%E5%95%8F%E6%9E%97%E5%85%B6%E8%A1%9E-06C755?style=for-the-badge"></a> <a href="LICENSE"><img alt="Apache-2.0 授權" src="https://img.shields.io/badge/%E5%85%8D%E8%B2%BB%E9%96%8B%E6%BA%90%20Apache_2.0-5d667a?style=for-the-badge"></a></p>
+
+<p align="center"><sub>Look up a listing by number or keyword from a CSV, Google Sheet or your own API.</sub></p>
+<!-- 門面結束 -->
+
 # tw-listing-lookup｜售版編號查詢
 
 房仲門市常見的狀況：同事拿著 DM 或售版上的**編號**問「這間是哪裡？誰的案子？」。
@@ -11,6 +19,14 @@
 線上試用：<https://larryveryhandsome.github.io/tw-listing-lookup/>
 
 ---
+
+<!-- 畫面開始 -->
+## 畫面
+
+<table><tr><td width="76%"><img src="docs/shot-desktop.webp" alt="電腦版畫面"></td><td width="24%"><img src="docs/shot-mobile.webp" alt="手機版畫面"></td></tr></table>
+
+<sub>畫面裡的店名、人名、地址、電話都是示範資料。</sub>
+<!-- 畫面結束 -->
 
 ## 適合誰
 
